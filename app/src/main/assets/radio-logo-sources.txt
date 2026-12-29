@@ -1,0 +1,10 @@
+Finnish radio station artwork
+Yle Radio Suomi: https://images.cdn.yle.fi/image/upload/yle-radio-suomi_vt.png
+Yle Radio 1: https://images.cdn.yle.fi/image/upload/yle-radio-1_vt.png
+YleX: https://images.cdn.yle.fi/image/upload/ylex_vt.png
+Yle Klassinen: https://images.cdn.yle.fi/image/upload/yle-klassinen_vt.png
+Yle logos belong to Yleisradio Oy; used unchanged to identify their streams.
+Radio Helsinki: TaiTietäväinen, Wikimedia Commons; cropped by VauTee.
+https://commons.wikimedia.org/wiki/File:Radio-helsinki.png
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Image used unchanged.

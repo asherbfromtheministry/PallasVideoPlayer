@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PallasVideoPlayer</string>
+    <string name="internal_video_seek_time">%1$s / %2$s</string>
+    <string name="iptv_reliability_score">Playback reliability %1$s</string>
+    <string name="iptv_reliability_no_data">Playback reliability unavailable until watched</string>
+</resources>
